@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chenhao5213.github.io/freedom-paradise/sitemap.xml
