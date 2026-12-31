@@ -127,6 +127,10 @@
       {
         q: "不自驾怎么去内蒙古九星天际马场？",
         a: "骑术班与马背旅行均包含赤峰集合与往返接驳；自驾可直接导航「赤峰市克什克腾旗红山子乡天太永村」，距赤峰市区约 200km / 3.5–4 小时。散客单项预约如需接送，可提前预约赤峰单程包车 ¥500。"
+      },
+      {
+        q: "2027 年早鸟价、多人价与永久会员折扣怎么算？",
+        a: "仅适用于档期产品（0基础草原骑术班 22 期 / 深度马背旅行 18 期，不含单日马场灵活预约）：银会员（参加过 1 次）9 折；金会员（参加过 2 次及以上）8 折；早鸟价（每年 5.1 之前报名）9 折；多人价（2 人及以上同行）9 折。参加过驭动驰风任意马背档期活动即为永久会员；以上折扣不可叠加使用，最终解释权归内蒙古九星天际马场所有。"
       }
     ],
     en: [
@@ -153,6 +157,10 @@
       {
         q: "How do I get to Nine-Star Horizon Ranch from Chifeng?",
         a: "All multi-day expeditions and academy cohorts include Chifeng round-trip transfers. Self-drivers can navigate to Tiantaiyong Village, Hongshanzi Township, Hexigten Banner, Chifeng (approx. 200 km / 3.5–4 hrs from downtown Chifeng). Private one-way transfer is available at ¥500."
+      },
+      {
+        q: "What are the 2027 early-bird, group, and permanent membership discounts?",
+        a: "Valid on scheduled cohorts ONLY (Beginner Riding Academy & Horseback Expedition; excludes flexible single-day ranch rides): Silver Member (1 past cohort) 10% off (9折); Gold Member (2+ past cohorts) 20% off (8折); Early-Bird (booked before May 1 each year) 10% off; Group Rate (2+ riders booking together) 10% off. Joining any scheduled cohort grants permanent membership. Discounts cannot be combined. Final interpretation belongs to Nine-Star Horizon Ranch."
       }
     ]
   };
@@ -262,6 +270,16 @@
       "rp4.title": "草原射箭练习课（含教学）",
       "rp4.val": "30m ¥100 · 1h ¥180",
       "trails.title": "6 条草原野骑实测线路（28–60km）",
+      "ben.title": "2027 官方早鸟、同行与永久会员权益",
+      "ben.silver.title": "银会员（参加过 1 次）",
+      "ben.silver.val": "9 折",
+      "ben.gold.title": "金会员（参加过 2 次及以上）",
+      "ben.gold.val": "8 折",
+      "ben.early.title": "早鸟价（每年 5.1 之前报名）",
+      "ben.early.val": "9 折",
+      "ben.group.title": "多人价（2 人及以上同行）",
+      "ben.group.val": "9 折",
+      "ben.note": "注：以上优惠仅适用于档期产品（0基础草原骑术班 22 期 / 深度马背旅行 18 期），不含单日马场预约项目。参加过驭动驰风任意马背档期活动即为永久会员；以上折扣不可叠加使用，最终解释权归内蒙古九星天际马场所有。",
       "camp.tag": "CAMP & LOGISTICS",
       "camp.title": "草原露营真不是受罪：金字塔帐篷、热水澡与硬派托底",
       "camp.sub": "提前搭营、大件托运、现烹热菜、全程随行越野保障车与 100 万马术专项险。",
@@ -425,6 +443,16 @@
       "rp4.title": "Archery Coaching",
       "rp4.val": "30m ¥100 · 1h ¥180",
       "trails.title": "6 Signature Steppe Day Trails (28–60 km)",
+      "ben.title": "2027 Early-Bird, Group & Permanent Membership Rates",
+      "ben.silver.title": "Silver Member (1 past cohort)",
+      "ben.silver.val": "10% OFF",
+      "ben.gold.title": "Gold Member (2+ past cohorts)",
+      "ben.gold.val": "20% OFF",
+      "ben.early.title": "Early-Bird (before May 1)",
+      "ben.early.val": "10% OFF",
+      "ben.group.title": "Group Rate (2+ riders)",
+      "ben.group.val": "10% OFF",
+      "ben.note": "Note: Valid on scheduled cohorts ONLY (Beginner Riding Academy & Horseback Expedition; excludes flexible single-day ranch rides). Joining any scheduled Freedom Paradise cohort grants permanent membership. Discounts cannot be combined. Final interpretation belongs to Nine-Star Horizon Ranch.",
       "camp.tag": "CAMP & LOGISTICS",
       "camp.title": "Real Comfort on the Wild Steppe",
       "camp.sub": "Pre-pitched pyramid tents, hot showers, 4x4 support crew, hot chef meals & ¥1M insurance.",
